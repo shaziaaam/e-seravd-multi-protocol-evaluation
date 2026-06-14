@@ -1,0 +1,13 @@
+# Pinned to ranges compatible with the Kaggle environment that produced the
+# results. For exact reproduction, match the versions in your Kaggle base image
+# (run `pip freeze` there). tensorflow>=2.8 is required for enable_op_determinism.
+numpy>=1.23,<2.0
+pandas>=1.5
+scipy>=1.10
+librosa>=0.10
+scikit-learn>=1.2
+tensorflow>=2.12,<2.16
+matplotlib>=3.6
+soundfile>=0.12
+openpyxl>=3.1
+tqdm>=4.65

@@ -1,0 +1,2 @@
+experiment,protocol,augmentation,accuracy_mean,accuracy_std,f1_macro_mean,f1_macro_std,f1_weighted_mean,f1_weighted_std,uar_mean,uar_std
+E8_sgkf_no_aug,sgkf_k3,none,0.30824666053651745,0.10541603598913386,0.2616544134073817,0.13403457559564808,0.26476863170956483,0.15050164022578566,0.31309998569163994,0.09598582983969392

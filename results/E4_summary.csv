@@ -1,0 +1,2 @@
+experiment,protocol,augmentation,accuracy_mean,accuracy_std,f1_macro_mean,f1_macro_std,f1_weighted_mean,f1_weighted_std,uar_mean,uar_std
+E4_5fold_with_aug,5fold_cv,time_stretch_3x,0.53,0.03613247231446467,0.5295045712656299,0.03722078560378403,0.5295045712656299,0.03722078560378407,0.53,0.03613247231446466

@@ -1,0 +1,2 @@
+experiment,protocol,augmentation,accuracy,f1_macro,f1_weighted,uar,n_train,n_test
+E1_random_no_aug,random_80_20,none,0.44583333333333336,0.41423229681294194,0.414232296812942,0.4458333333333333,960,240

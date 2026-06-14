@@ -1,0 +1,2 @@
+experiment,protocol,augmentation,accuracy_mean,accuracy_std,f1_macro_mean,f1_macro_std,f1_weighted_mean,f1_weighted_std,uar_mean,uar_std
+E6_lofo_with_aug,lofo,time_stretch_3x,0.3997455259006997,0.04603239054372436,0.37358705397175074,0.05536519828532371,0.4001999304217842,0.048480394222167086,0.3956897495172072,0.0455847658421347

@@ -1,0 +1,7 @@
+Property,Reference paper [13],Official specification,Measured (this audit)
+Sample rate,16 kHz,44100 Hz,44100 Hz
+Channels,Mono (1),Stereo (2),Stereo (2)
+Bit depth,Not stated,32 bit float,FLOAT
+Peak level,-3 dB (normalized),Not specified,~-0.4 dBFS (near full scale)
+Duration range,~1.0-5.6 s,0.83-6.87 s,0.83-6.87 s
+File count,1200,1200,1200
